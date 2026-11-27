@@ -7,7 +7,7 @@ A consolidated Python animation controller for the original Pi Hut 3D Christmas 
 A demonstration of the Christmas tree's animated red LED
 lighting effects, running on a Raspberry Pi Zero 2 W.
 
-![Christmas tree animation](./xmas-tree-demo-compact.gif)
+![Christmas tree animation](./xmas-tree-demo.gif)
 
 ## Setup
 
