@@ -2,6 +2,13 @@
 
 A consolidated Python animation controller for the original Pi Hut 3D Christmas tree (24 red LEDs and one white star), not the RGB model. Developed on a Raspberry Pi Zero 2 W running Raspberry Pi OS Bookworm. DMA-timed pigpio PWM avoids the visible flicker observed with software PWM.
 
+## Animation Demo
+
+A demonstration of the Christmas tree's animated red LED
+lighting effects, running on a Raspberry Pi Zero 2 W.
+
+![Christmas tree animation](./xmas-tree-demo-compact.gif)
+
 ## Setup
 
 On a compatible Raspberry Pi running Raspberry Pi OS with pigpio packages available:
